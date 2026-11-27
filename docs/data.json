@@ -2,7 +2,7 @@
   "site": "SY 软件下载",
   "subtitle": "官方下载 · 请认准本页面",
   "repo": "sushangxiong0312-ctrl/SY",
-  "generatedAt": "2026-11-27T01:56:53.462Z",
+  "generatedAt": "2026-11-27T02:00:56.322Z",
   "categories": [
     {
       "key": "full",
@@ -46,31 +46,6 @@
           "body": "- 工作流通用机器人移动节点增加“阻塞等待”，默认开启，置于“超时报警”旁；关闭后放行后续节点，保留运动完成跟踪、停止、超时报警及失败处理，保存和复制均保留设置。\n- 修复工作流属性区“获取当前位置”按钮在悬停、按下、禁用及读取中变为浅色而文字不清的问题，统一深色按钮状态。\n- HMI 绑定槽位的页面按容器边界和圆角裁剪，超出内容隐藏，避免遮挡槽位外框、页签和相邻说明区；支持多页分类、热重载与窗口缩放。\n- 修复工作流机器人移动节点双击 JOG 的坐标显示：位置和姿态随所选工件坐标换算，统一设备调整页显示规则；无效坐标系清空反馈，隔离重连缓存和迟到连接通知。\n- 机器调整机器人 JOG 工件坐标改为当前机器人下拉选择，笛卡尔反馈同步显示所选坐标；电装支持只读 Work 定义换算并隔离重连缓存。\n- 修正虚拟机器人异步直线、关节及圆弧运动未向插补循环传入取消标记的问题，补充取消回归。\n- 工作流机器人点位增加获取当前位置：支持绝对点、圆弧、关节、多点与示教；保护参数绑定并保留电装原生构型和坐标编号，相对移动暂不增加。\n- 正运动 EtherCAT 回零按标准驱动器模式自动调用 BusCmd_Datum，114 等控制器模式保持 Single_Datum；删除额外回零方式选项，修正回零失败、取消及完成判断。\n- 工序控件改为「实时」同款单钮：整块按钮按实时状态着色（运行绿/暂停橙/异常红/完成蓝/停止灰）+名称/Step 行，组合式「状态条+动作方块」废弃；启动用途=点击启动、运行中再点停止；与工作流控件完全同款，老页面自动换新样子不用重拖",
           "files": [
             {
-              "name": "HmiTouchControls.dll",
-              "size": 178176,
-              "downloadCount": 0,
-              "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v3.1.30/HmiTouchControls.dll",
-              "category": "lib",
-              "mirrors": [
-                {
-                  "name": "加速线路 1",
-                  "url": "https://ghfast.top/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v3.1.30/HmiTouchControls.dll"
-                },
-                {
-                  "name": "加速线路 2",
-                  "url": "https://ghproxy.net/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v3.1.30/HmiTouchControls.dll"
-                },
-                {
-                  "name": "加速线路 3",
-                  "url": "https://gh-proxy.com/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v3.1.30/HmiTouchControls.dll"
-                },
-                {
-                  "name": "加速线路 4",
-                  "url": "https://mirror.ghproxy.com/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v3.1.30/HmiTouchControls.dll"
-                }
-              ]
-            },
-            {
               "name": "AutoSoftware_v3.1.30.zip",
               "size": 87427278,
               "downloadCount": 0,
@@ -92,6 +67,31 @@
                 {
                   "name": "加速线路 4",
                   "url": "https://mirror.ghproxy.com/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v3.1.30/AutoSoftware_v3.1.30.zip"
+                }
+              ]
+            },
+            {
+              "name": "HmiTouchControls.dll",
+              "size": 178176,
+              "downloadCount": 0,
+              "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v3.1.30/HmiTouchControls.dll",
+              "category": "lib",
+              "mirrors": [
+                {
+                  "name": "加速线路 1",
+                  "url": "https://ghfast.top/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v3.1.30/HmiTouchControls.dll"
+                },
+                {
+                  "name": "加速线路 2",
+                  "url": "https://ghproxy.net/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v3.1.30/HmiTouchControls.dll"
+                },
+                {
+                  "name": "加速线路 3",
+                  "url": "https://gh-proxy.com/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v3.1.30/HmiTouchControls.dll"
+                },
+                {
+                  "name": "加速线路 4",
+                  "url": "https://mirror.ghproxy.com/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v3.1.30/HmiTouchControls.dll"
                 }
               ]
             }
@@ -3910,31 +3910,6 @@
           "body": "- 工序 ShowNotice 加时间参数 ShowNotice(消息,秒): 秒<=0(默认)横幅不自动消失、点确定或Esc才关, 正数则该秒数后自动消失\n- 修复丝杆花键手机远程进给绝对移动不动: 进给显示改用解耦进给坐标, 与绝对/相对移动同坐标系",
           "files": [
             {
-              "name": "HmiTouchControls.dll",
-              "size": 93696,
-              "downloadCount": 0,
-              "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.24.5/HmiTouchControls.dll",
-              "category": "other",
-              "mirrors": [
-                {
-                  "name": "加速线路 1",
-                  "url": "https://ghfast.top/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.24.5/HmiTouchControls.dll"
-                },
-                {
-                  "name": "加速线路 2",
-                  "url": "https://ghproxy.net/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.24.5/HmiTouchControls.dll"
-                },
-                {
-                  "name": "加速线路 3",
-                  "url": "https://gh-proxy.com/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.24.5/HmiTouchControls.dll"
-                },
-                {
-                  "name": "加速线路 4",
-                  "url": "https://mirror.ghproxy.com/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.24.5/HmiTouchControls.dll"
-                }
-              ]
-            },
-            {
               "name": "AutoSoftware_v2.24.5.zip",
               "size": 135666018,
               "downloadCount": 2,
@@ -3956,6 +3931,31 @@
                 {
                   "name": "加速线路 4",
                   "url": "https://mirror.ghproxy.com/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.24.5/AutoSoftware_v2.24.5.zip"
+                }
+              ]
+            },
+            {
+              "name": "HmiTouchControls.dll",
+              "size": 93696,
+              "downloadCount": 0,
+              "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.24.5/HmiTouchControls.dll",
+              "category": "other",
+              "mirrors": [
+                {
+                  "name": "加速线路 1",
+                  "url": "https://ghfast.top/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.24.5/HmiTouchControls.dll"
+                },
+                {
+                  "name": "加速线路 2",
+                  "url": "https://ghproxy.net/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.24.5/HmiTouchControls.dll"
+                },
+                {
+                  "name": "加速线路 3",
+                  "url": "https://gh-proxy.com/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.24.5/HmiTouchControls.dll"
+                },
+                {
+                  "name": "加速线路 4",
+                  "url": "https://mirror.ghproxy.com/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.24.5/HmiTouchControls.dll"
                 }
               ]
             }
@@ -5349,31 +5349,6 @@
           "body": "- 机器调整气缸页: 单作用(单点)气缸也显示「缩回」按钮——缩回=断伸出线圈DO(弹簧复位), 与伸出构成一个点的 on/off 两态控制",
           "files": [
             {
-              "name": "HmiTouchControls.dll",
-              "size": 93696,
-              "downloadCount": 0,
-              "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.37/HmiTouchControls.dll",
-              "category": "other",
-              "mirrors": [
-                {
-                  "name": "加速线路 1",
-                  "url": "https://ghfast.top/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.37/HmiTouchControls.dll"
-                },
-                {
-                  "name": "加速线路 2",
-                  "url": "https://ghproxy.net/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.37/HmiTouchControls.dll"
-                },
-                {
-                  "name": "加速线路 3",
-                  "url": "https://gh-proxy.com/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.37/HmiTouchControls.dll"
-                },
-                {
-                  "name": "加速线路 4",
-                  "url": "https://mirror.ghproxy.com/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.37/HmiTouchControls.dll"
-                }
-              ]
-            },
-            {
               "name": "AutoSoftware_v2.12.37.zip",
               "size": 289109064,
               "downloadCount": 1,
@@ -5395,6 +5370,31 @@
                 {
                   "name": "加速线路 4",
                   "url": "https://mirror.ghproxy.com/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.37/AutoSoftware_v2.12.37.zip"
+                }
+              ]
+            },
+            {
+              "name": "HmiTouchControls.dll",
+              "size": 93696,
+              "downloadCount": 0,
+              "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.37/HmiTouchControls.dll",
+              "category": "other",
+              "mirrors": [
+                {
+                  "name": "加速线路 1",
+                  "url": "https://ghfast.top/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.37/HmiTouchControls.dll"
+                },
+                {
+                  "name": "加速线路 2",
+                  "url": "https://ghproxy.net/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.37/HmiTouchControls.dll"
+                },
+                {
+                  "name": "加速线路 3",
+                  "url": "https://gh-proxy.com/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.37/HmiTouchControls.dll"
+                },
+                {
+                  "name": "加速线路 4",
+                  "url": "https://mirror.ghproxy.com/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.37/HmiTouchControls.dll"
                 }
               ]
             }
@@ -5955,7 +5955,33 @@
       "key": "driver",
       "label": "🖥️ 驱动",
       "mode": "flat",
-      "files": []
+      "files": [
+        {
+          "name": "exe",
+          "size": 1351592448,
+          "downloadCount": 0,
+          "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v3.1.30/exe",
+          "category": "driver",
+          "mirrors": [
+            {
+              "name": "加速线路 1",
+              "url": "https://ghfast.top/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v3.1.30/exe"
+            },
+            {
+              "name": "加速线路 2",
+              "url": "https://ghproxy.net/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v3.1.30/exe"
+            },
+            {
+              "name": "加速线路 3",
+              "url": "https://gh-proxy.com/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v3.1.30/exe"
+            },
+            {
+              "name": "加速线路 4",
+              "url": "https://mirror.ghproxy.com/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v3.1.30/exe"
+            }
+          ]
+        }
+      ]
     },
     {
       "key": "device",
@@ -6026,31 +6052,6 @@
       "body": "- 工作流通用机器人移动节点增加“阻塞等待”，默认开启，置于“超时报警”旁；关闭后放行后续节点，保留运动完成跟踪、停止、超时报警及失败处理，保存和复制均保留设置。\n- 修复工作流属性区“获取当前位置”按钮在悬停、按下、禁用及读取中变为浅色而文字不清的问题，统一深色按钮状态。\n- HMI 绑定槽位的页面按容器边界和圆角裁剪，超出内容隐藏，避免遮挡槽位外框、页签和相邻说明区；支持多页分类、热重载与窗口缩放。\n- 修复工作流机器人移动节点双击 JOG 的坐标显示：位置和姿态随所选工件坐标换算，统一设备调整页显示规则；无效坐标系清空反馈，隔离重连缓存和迟到连接通知。\n- 机器调整机器人 JOG 工件坐标改为当前机器人下拉选择，笛卡尔反馈同步显示所选坐标；电装支持只读 Work 定义换算并隔离重连缓存。\n- 修正虚拟机器人异步直线、关节及圆弧运动未向插补循环传入取消标记的问题，补充取消回归。\n- 工作流机器人点位增加获取当前位置：支持绝对点、圆弧、关节、多点与示教；保护参数绑定并保留电装原生构型和坐标编号，相对移动暂不增加。\n- 正运动 EtherCAT 回零按标准驱动器模式自动调用 BusCmd_Datum，114 等控制器模式保持 Single_Datum；删除额外回零方式选项，修正回零失败、取消及完成判断。\n- 工序控件改为「实时」同款单钮：整块按钮按实时状态着色（运行绿/暂停橙/异常红/完成蓝/停止灰）+名称/Step 行，组合式「状态条+动作方块」废弃；启动用途=点击启动、运行中再点停止；与工作流控件完全同款，老页面自动换新样子不用重拖",
       "files": [
         {
-          "name": "HmiTouchControls.dll",
-          "size": 178176,
-          "downloadCount": 0,
-          "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v3.1.30/HmiTouchControls.dll",
-          "category": "lib",
-          "mirrors": [
-            {
-              "name": "加速线路 1",
-              "url": "https://ghfast.top/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v3.1.30/HmiTouchControls.dll"
-            },
-            {
-              "name": "加速线路 2",
-              "url": "https://ghproxy.net/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v3.1.30/HmiTouchControls.dll"
-            },
-            {
-              "name": "加速线路 3",
-              "url": "https://gh-proxy.com/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v3.1.30/HmiTouchControls.dll"
-            },
-            {
-              "name": "加速线路 4",
-              "url": "https://mirror.ghproxy.com/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v3.1.30/HmiTouchControls.dll"
-            }
-          ]
-        },
-        {
           "name": "AutoSoftware_v3.1.30.zip",
           "size": 87427278,
           "downloadCount": 0,
@@ -6072,6 +6073,56 @@
             {
               "name": "加速线路 4",
               "url": "https://mirror.ghproxy.com/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v3.1.30/AutoSoftware_v3.1.30.zip"
+            }
+          ]
+        },
+        {
+          "name": "exe",
+          "size": 1351592448,
+          "downloadCount": 0,
+          "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v3.1.30/exe",
+          "category": "driver",
+          "mirrors": [
+            {
+              "name": "加速线路 1",
+              "url": "https://ghfast.top/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v3.1.30/exe"
+            },
+            {
+              "name": "加速线路 2",
+              "url": "https://ghproxy.net/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v3.1.30/exe"
+            },
+            {
+              "name": "加速线路 3",
+              "url": "https://gh-proxy.com/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v3.1.30/exe"
+            },
+            {
+              "name": "加速线路 4",
+              "url": "https://mirror.ghproxy.com/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v3.1.30/exe"
+            }
+          ]
+        },
+        {
+          "name": "HmiTouchControls.dll",
+          "size": 178176,
+          "downloadCount": 0,
+          "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v3.1.30/HmiTouchControls.dll",
+          "category": "lib",
+          "mirrors": [
+            {
+              "name": "加速线路 1",
+              "url": "https://ghfast.top/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v3.1.30/HmiTouchControls.dll"
+            },
+            {
+              "name": "加速线路 2",
+              "url": "https://ghproxy.net/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v3.1.30/HmiTouchControls.dll"
+            },
+            {
+              "name": "加速线路 3",
+              "url": "https://gh-proxy.com/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v3.1.30/HmiTouchControls.dll"
+            },
+            {
+              "name": "加速线路 4",
+              "url": "https://mirror.ghproxy.com/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v3.1.30/HmiTouchControls.dll"
             }
           ]
         }
@@ -9951,31 +10002,6 @@
       "body": "- 工序 ShowNotice 加时间参数 ShowNotice(消息,秒): 秒<=0(默认)横幅不自动消失、点确定或Esc才关, 正数则该秒数后自动消失\n- 修复丝杆花键手机远程进给绝对移动不动: 进给显示改用解耦进给坐标, 与绝对/相对移动同坐标系",
       "files": [
         {
-          "name": "HmiTouchControls.dll",
-          "size": 93696,
-          "downloadCount": 0,
-          "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.24.5/HmiTouchControls.dll",
-          "category": "other",
-          "mirrors": [
-            {
-              "name": "加速线路 1",
-              "url": "https://ghfast.top/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.24.5/HmiTouchControls.dll"
-            },
-            {
-              "name": "加速线路 2",
-              "url": "https://ghproxy.net/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.24.5/HmiTouchControls.dll"
-            },
-            {
-              "name": "加速线路 3",
-              "url": "https://gh-proxy.com/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.24.5/HmiTouchControls.dll"
-            },
-            {
-              "name": "加速线路 4",
-              "url": "https://mirror.ghproxy.com/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.24.5/HmiTouchControls.dll"
-            }
-          ]
-        },
-        {
           "name": "AutoSoftware_v2.24.5.zip",
           "size": 135666018,
           "downloadCount": 2,
@@ -9997,6 +10023,31 @@
             {
               "name": "加速线路 4",
               "url": "https://mirror.ghproxy.com/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.24.5/AutoSoftware_v2.24.5.zip"
+            }
+          ]
+        },
+        {
+          "name": "HmiTouchControls.dll",
+          "size": 93696,
+          "downloadCount": 0,
+          "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.24.5/HmiTouchControls.dll",
+          "category": "other",
+          "mirrors": [
+            {
+              "name": "加速线路 1",
+              "url": "https://ghfast.top/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.24.5/HmiTouchControls.dll"
+            },
+            {
+              "name": "加速线路 2",
+              "url": "https://ghproxy.net/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.24.5/HmiTouchControls.dll"
+            },
+            {
+              "name": "加速线路 3",
+              "url": "https://gh-proxy.com/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.24.5/HmiTouchControls.dll"
+            },
+            {
+              "name": "加速线路 4",
+              "url": "https://mirror.ghproxy.com/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.24.5/HmiTouchControls.dll"
             }
           ]
         }
@@ -11390,31 +11441,6 @@
       "body": "- 机器调整气缸页: 单作用(单点)气缸也显示「缩回」按钮——缩回=断伸出线圈DO(弹簧复位), 与伸出构成一个点的 on/off 两态控制",
       "files": [
         {
-          "name": "HmiTouchControls.dll",
-          "size": 93696,
-          "downloadCount": 0,
-          "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.37/HmiTouchControls.dll",
-          "category": "other",
-          "mirrors": [
-            {
-              "name": "加速线路 1",
-              "url": "https://ghfast.top/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.37/HmiTouchControls.dll"
-            },
-            {
-              "name": "加速线路 2",
-              "url": "https://ghproxy.net/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.37/HmiTouchControls.dll"
-            },
-            {
-              "name": "加速线路 3",
-              "url": "https://gh-proxy.com/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.37/HmiTouchControls.dll"
-            },
-            {
-              "name": "加速线路 4",
-              "url": "https://mirror.ghproxy.com/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.37/HmiTouchControls.dll"
-            }
-          ]
-        },
-        {
           "name": "AutoSoftware_v2.12.37.zip",
           "size": 289109064,
           "downloadCount": 1,
@@ -11436,6 +11462,31 @@
             {
               "name": "加速线路 4",
               "url": "https://mirror.ghproxy.com/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.37/AutoSoftware_v2.12.37.zip"
+            }
+          ]
+        },
+        {
+          "name": "HmiTouchControls.dll",
+          "size": 93696,
+          "downloadCount": 0,
+          "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.37/HmiTouchControls.dll",
+          "category": "other",
+          "mirrors": [
+            {
+              "name": "加速线路 1",
+              "url": "https://ghfast.top/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.37/HmiTouchControls.dll"
+            },
+            {
+              "name": "加速线路 2",
+              "url": "https://ghproxy.net/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.37/HmiTouchControls.dll"
+            },
+            {
+              "name": "加速线路 3",
+              "url": "https://gh-proxy.com/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.37/HmiTouchControls.dll"
+            },
+            {
+              "name": "加速线路 4",
+              "url": "https://mirror.ghproxy.com/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.37/HmiTouchControls.dll"
             }
           ]
         }
