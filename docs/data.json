@@ -2,7 +2,7 @@
   "site": "SY 软件下载",
   "subtitle": "官方下载 · 请认准本页面",
   "repo": "sushangxiong0312-ctrl/SY",
-  "generatedAt": "2026-11-27T01:56:27.814Z",
+  "generatedAt": "2026-11-27T01:56:53.462Z",
   "categories": [
     {
       "key": "full",
@@ -71,27 +71,27 @@
               ]
             },
             {
-              "name": "exe",
-              "size": 1351592448,
+              "name": "AutoSoftware_v3.1.30.zip",
+              "size": 87427278,
               "downloadCount": 0,
-              "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v3.1.30/exe",
-              "category": "other",
+              "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v3.1.30/AutoSoftware_v3.1.30.zip",
+              "category": "full",
               "mirrors": [
                 {
                   "name": "加速线路 1",
-                  "url": "https://ghfast.top/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v3.1.30/exe"
+                  "url": "https://ghfast.top/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v3.1.30/AutoSoftware_v3.1.30.zip"
                 },
                 {
                   "name": "加速线路 2",
-                  "url": "https://ghproxy.net/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v3.1.30/exe"
+                  "url": "https://ghproxy.net/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v3.1.30/AutoSoftware_v3.1.30.zip"
                 },
                 {
                   "name": "加速线路 3",
-                  "url": "https://gh-proxy.com/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v3.1.30/exe"
+                  "url": "https://gh-proxy.com/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v3.1.30/AutoSoftware_v3.1.30.zip"
                 },
                 {
                   "name": "加速线路 4",
-                  "url": "https://mirror.ghproxy.com/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v3.1.30/exe"
+                  "url": "https://mirror.ghproxy.com/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v3.1.30/AutoSoftware_v3.1.30.zip"
                 }
               ]
             }
@@ -6051,27 +6051,27 @@
           ]
         },
         {
-          "name": "exe",
-          "size": 1351592448,
+          "name": "AutoSoftware_v3.1.30.zip",
+          "size": 87427278,
           "downloadCount": 0,
-          "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v3.1.30/exe",
-          "category": "other",
+          "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v3.1.30/AutoSoftware_v3.1.30.zip",
+          "category": "full",
           "mirrors": [
             {
               "name": "加速线路 1",
-              "url": "https://ghfast.top/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v3.1.30/exe"
+              "url": "https://ghfast.top/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v3.1.30/AutoSoftware_v3.1.30.zip"
             },
             {
               "name": "加速线路 2",
-              "url": "https://ghproxy.net/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v3.1.30/exe"
+              "url": "https://ghproxy.net/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v3.1.30/AutoSoftware_v3.1.30.zip"
             },
             {
               "name": "加速线路 3",
-              "url": "https://gh-proxy.com/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v3.1.30/exe"
+              "url": "https://gh-proxy.com/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v3.1.30/AutoSoftware_v3.1.30.zip"
             },
             {
               "name": "加速线路 4",
-              "url": "https://mirror.ghproxy.com/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v3.1.30/exe"
+              "url": "https://mirror.ghproxy.com/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v3.1.30/AutoSoftware_v3.1.30.zip"
             }
           ]
         }
