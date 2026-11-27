@@ -2,7 +2,7 @@
   "site": "SY 软件下载",
   "subtitle": "官方下载 · 请认准本页面",
   "repo": "sushangxiong0312-ctrl/SY",
-  "generatedAt": "2026-11-05T07:42:36.754Z",
+  "generatedAt": "2026-11-27T01:47:25.446Z",
   "categories": [
     {
       "key": "full",
@@ -37,6 +37,16 @@
       "mode": "versions",
       "versions": [
         {
+          "version": "v3.1.30",
+          "tag": "v3.1.30",
+          "trackKey": "app",
+          "title": "v3.1.30",
+          "date": "2026-11-27T01:47:14Z",
+          "prerelease": false,
+          "body": "- 工作流通用机器人移动节点增加“阻塞等待”，默认开启，置于“超时报警”旁；关闭后放行后续节点，保留运动完成跟踪、停止、超时报警及失败处理，保存和复制均保留设置。\n- 修复工作流属性区“获取当前位置”按钮在悬停、按下、禁用及读取中变为浅色而文字不清的问题，统一深色按钮状态。\n- HMI 绑定槽位的页面按容器边界和圆角裁剪，超出内容隐藏，避免遮挡槽位外框、页签和相邻说明区；支持多页分类、热重载与窗口缩放。\n- 修复工作流机器人移动节点双击 JOG 的坐标显示：位置和姿态随所选工件坐标换算，统一设备调整页显示规则；无效坐标系清空反馈，隔离重连缓存和迟到连接通知。\n- 机器调整机器人 JOG 工件坐标改为当前机器人下拉选择，笛卡尔反馈同步显示所选坐标；电装支持只读 Work 定义换算并隔离重连缓存。\n- 修正虚拟机器人异步直线、关节及圆弧运动未向插补循环传入取消标记的问题，补充取消回归。\n- 工作流机器人点位增加获取当前位置：支持绝对点、圆弧、关节、多点与示教；保护参数绑定并保留电装原生构型和坐标编号，相对移动暂不增加。\n- 正运动 EtherCAT 回零按标准驱动器模式自动调用 BusCmd_Datum，114 等控制器模式保持 Single_Datum；删除额外回零方式选项，修正回零失败、取消及完成判断。\n- 工序控件改为「实时」同款单钮：整块按钮按实时状态着色（运行绿/暂停橙/异常红/完成蓝/停止灰）+名称/Step 行，组合式「状态条+动作方块」废弃；启动用途=点击启动、运行中再点停止；与工作流控件完全同款，老页面自动换新样子不用重拖",
+          "files": []
+        },
+        {
           "version": "v2.39.344",
           "tag": "v2.39.344",
           "trackKey": "app",
@@ -48,7 +58,7 @@
             {
               "name": "AutoSoftware_v2.39.344.zip",
               "size": 170701041,
-              "downloadCount": 0,
+              "downloadCount": 4,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.344/AutoSoftware_v2.39.344.zip",
               "category": "full",
               "mirrors": [
@@ -73,7 +83,7 @@
             {
               "name": "HmiTouchControls.dll",
               "size": 178176,
-              "downloadCount": 0,
+              "downloadCount": 2,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.344/HmiTouchControls.dll",
               "category": "lib",
               "mirrors": [
@@ -109,7 +119,7 @@
             {
               "name": "AutoSoftware_v2.39.223.zip",
               "size": 136412943,
-              "downloadCount": 5,
+              "downloadCount": 6,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.223/AutoSoftware_v2.39.223.zip",
               "category": "full",
               "mirrors": [
@@ -170,7 +180,7 @@
             {
               "name": "AutoSoftware_v2.39.160.zip",
               "size": 134117066,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.160/AutoSoftware_v2.39.160.zip",
               "category": "full",
               "mirrors": [
@@ -231,7 +241,7 @@
             {
               "name": "AutoSoftware_v2.39.159.zip",
               "size": 134117369,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.159/AutoSoftware_v2.39.159.zip",
               "category": "full",
               "mirrors": [
@@ -256,7 +266,7 @@
             {
               "name": "HmiTouchControls.dll",
               "size": 225280,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.159/HmiTouchControls.dll",
               "category": "lib",
               "mirrors": [
@@ -292,7 +302,7 @@
             {
               "name": "AutoSoftware_v2.39.158.zip",
               "size": 136265284,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.158/AutoSoftware_v2.39.158.zip",
               "category": "full",
               "mirrors": [
@@ -353,7 +363,7 @@
             {
               "name": "AutoSoftware_v2.39.157.zip",
               "size": 136263618,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.157/AutoSoftware_v2.39.157.zip",
               "category": "full",
               "mirrors": [
@@ -378,7 +388,7 @@
             {
               "name": "HmiTouchControls.dll",
               "size": 220672,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.157/HmiTouchControls.dll",
               "category": "lib",
               "mirrors": [
@@ -414,7 +424,7 @@
             {
               "name": "AutoSoftware_v2.39.156.zip",
               "size": 136263290,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.156/AutoSoftware_v2.39.156.zip",
               "category": "full",
               "mirrors": [
@@ -475,7 +485,7 @@
             {
               "name": "AutoSoftware_v2.39.155.zip",
               "size": 136263086,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.155/AutoSoftware_v2.39.155.zip",
               "category": "full",
               "mirrors": [
@@ -536,7 +546,7 @@
             {
               "name": "AutoSoftware_v2.39.154.zip",
               "size": 136262888,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.154/AutoSoftware_v2.39.154.zip",
               "category": "full",
               "mirrors": [
@@ -561,7 +571,7 @@
             {
               "name": "HmiTouchControls.dll",
               "size": 220160,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.154/HmiTouchControls.dll",
               "category": "lib",
               "mirrors": [
@@ -597,7 +607,7 @@
             {
               "name": "AutoSoftware_v2.39.153.zip",
               "size": 136262778,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.153/AutoSoftware_v2.39.153.zip",
               "category": "full",
               "mirrors": [
@@ -622,7 +632,7 @@
             {
               "name": "HmiTouchControls.dll",
               "size": 220160,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.153/HmiTouchControls.dll",
               "category": "lib",
               "mirrors": [
@@ -658,7 +668,7 @@
             {
               "name": "AutoSoftware_v2.39.152.zip",
               "size": 136262911,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.152/AutoSoftware_v2.39.152.zip",
               "category": "full",
               "mirrors": [
@@ -719,7 +729,7 @@
             {
               "name": "AutoSoftware_v2.39.151.zip",
               "size": 136262773,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.151/AutoSoftware_v2.39.151.zip",
               "category": "full",
               "mirrors": [
@@ -780,7 +790,7 @@
             {
               "name": "AutoSoftware_v2.39.150.zip",
               "size": 136262890,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.150/AutoSoftware_v2.39.150.zip",
               "category": "full",
               "mirrors": [
@@ -841,7 +851,7 @@
             {
               "name": "AutoSoftware_v2.39.149.zip",
               "size": 136260357,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.149/AutoSoftware_v2.39.149.zip",
               "category": "full",
               "mirrors": [
@@ -866,7 +876,7 @@
             {
               "name": "HmiTouchControls.dll",
               "size": 219136,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.149/HmiTouchControls.dll",
               "category": "lib",
               "mirrors": [
@@ -902,7 +912,7 @@
             {
               "name": "AutoSoftware_v2.39.148.zip",
               "size": 136260392,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.148/AutoSoftware_v2.39.148.zip",
               "category": "full",
               "mirrors": [
@@ -927,7 +937,7 @@
             {
               "name": "HmiTouchControls.dll",
               "size": 219136,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.148/HmiTouchControls.dll",
               "category": "lib",
               "mirrors": [
@@ -963,7 +973,7 @@
             {
               "name": "AutoSoftware_v2.39.147.zip",
               "size": 136260342,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.147/AutoSoftware_v2.39.147.zip",
               "category": "full",
               "mirrors": [
@@ -1024,7 +1034,7 @@
             {
               "name": "AutoSoftware_v2.39.146.zip",
               "size": 136257260,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.146/AutoSoftware_v2.39.146.zip",
               "category": "full",
               "mirrors": [
@@ -1049,7 +1059,7 @@
             {
               "name": "HmiTouchControls.dll",
               "size": 211968,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.146/HmiTouchControls.dll",
               "category": "lib",
               "mirrors": [
@@ -1085,7 +1095,7 @@
             {
               "name": "AutoSoftware_v2.39.145.zip",
               "size": 136257156,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.145/AutoSoftware_v2.39.145.zip",
               "category": "full",
               "mirrors": [
@@ -1146,7 +1156,7 @@
             {
               "name": "AutoSoftware_v2.39.144.zip",
               "size": 136257231,
-              "downloadCount": 0,
+              "downloadCount": 2,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.144/AutoSoftware_v2.39.144.zip",
               "category": "full",
               "mirrors": [
@@ -1207,7 +1217,7 @@
             {
               "name": "AutoSoftware_v2.39.143.zip",
               "size": 136256796,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.143/AutoSoftware_v2.39.143.zip",
               "category": "full",
               "mirrors": [
@@ -1268,7 +1278,7 @@
             {
               "name": "AutoSoftware_v2.39.142.zip",
               "size": 136256278,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.142/AutoSoftware_v2.39.142.zip",
               "category": "full",
               "mirrors": [
@@ -1293,7 +1303,7 @@
             {
               "name": "HmiTouchControls.dll",
               "size": 210944,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.142/HmiTouchControls.dll",
               "category": "lib",
               "mirrors": [
@@ -1329,7 +1339,7 @@
             {
               "name": "AutoSoftware_v2.39.141.zip",
               "size": 136257661,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.141/AutoSoftware_v2.39.141.zip",
               "category": "full",
               "mirrors": [
@@ -1390,7 +1400,7 @@
             {
               "name": "AutoSoftware_v2.39.140.zip",
               "size": 136256932,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.140/AutoSoftware_v2.39.140.zip",
               "category": "full",
               "mirrors": [
@@ -1415,7 +1425,7 @@
             {
               "name": "HmiTouchControls.dll",
               "size": 209920,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.140/HmiTouchControls.dll",
               "category": "lib",
               "mirrors": [
@@ -1451,7 +1461,7 @@
             {
               "name": "AutoSoftware_v2.39.139.zip",
               "size": 136256304,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.139/AutoSoftware_v2.39.139.zip",
               "category": "full",
               "mirrors": [
@@ -1512,7 +1522,7 @@
             {
               "name": "AutoSoftware_v2.39.138.zip",
               "size": 136253988,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.138/AutoSoftware_v2.39.138.zip",
               "category": "full",
               "mirrors": [
@@ -1573,7 +1583,7 @@
             {
               "name": "AutoSoftware_v2.39.137.zip",
               "size": 136253688,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.137/AutoSoftware_v2.39.137.zip",
               "category": "full",
               "mirrors": [
@@ -1634,7 +1644,7 @@
             {
               "name": "AutoSoftware_v2.39.136.zip",
               "size": 136252810,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.136/AutoSoftware_v2.39.136.zip",
               "category": "full",
               "mirrors": [
@@ -1659,7 +1669,7 @@
             {
               "name": "HmiTouchControls.dll",
               "size": 209408,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.136/HmiTouchControls.dll",
               "category": "lib",
               "mirrors": [
@@ -1695,7 +1705,7 @@
             {
               "name": "AutoSoftware_v2.39.135.zip",
               "size": 136250757,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.135/AutoSoftware_v2.39.135.zip",
               "category": "full",
               "mirrors": [
@@ -1756,7 +1766,7 @@
             {
               "name": "AutoSoftware_v2.39.134.zip",
               "size": 136244954,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.134/AutoSoftware_v2.39.134.zip",
               "category": "full",
               "mirrors": [
@@ -1792,7 +1802,7 @@
             {
               "name": "AutoSoftware_v2.39.132.zip",
               "size": 136234537,
-              "downloadCount": 2,
+              "downloadCount": 3,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.132/AutoSoftware_v2.39.132.zip",
               "category": "full",
               "mirrors": [
@@ -1817,7 +1827,7 @@
             {
               "name": "HmiTouchControls.dll",
               "size": 112640,
-              "downloadCount": 3,
+              "downloadCount": 4,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.132/HmiTouchControls.dll",
               "category": "lib",
               "mirrors": [
@@ -1853,7 +1863,7 @@
             {
               "name": "AutoSoftware_v2.39.75.zip",
               "size": 136053555,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.75/AutoSoftware_v2.39.75.zip",
               "category": "full",
               "mirrors": [
@@ -1878,7 +1888,7 @@
             {
               "name": "HmiTouchControls.dll",
               "size": 109568,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.75/HmiTouchControls.dll",
               "category": "lib",
               "mirrors": [
@@ -1914,7 +1924,7 @@
             {
               "name": "AutoSoftware_v2.39.73.zip",
               "size": 136053608,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.73/AutoSoftware_v2.39.73.zip",
               "category": "full",
               "mirrors": [
@@ -1975,7 +1985,7 @@
             {
               "name": "AutoSoftware_v2.39.56.zip",
               "size": 127819098,
-              "downloadCount": 2,
+              "downloadCount": 3,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.55/AutoSoftware_v2.39.56.zip",
               "category": "other",
               "mirrors": [
@@ -2021,7 +2031,7 @@
             {
               "name": "AutoSoftware_v2.39.21.zip",
               "size": 135831356,
-              "downloadCount": 1,
+              "downloadCount": 2,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.21/AutoSoftware_v2.39.21.zip",
               "category": "full",
               "mirrors": [
@@ -2046,7 +2056,7 @@
             {
               "name": "HmiTouchControls.dll",
               "size": 100352,
-              "downloadCount": 1,
+              "downloadCount": 2,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.21/HmiTouchControls.dll",
               "category": "lib",
               "mirrors": [
@@ -2082,7 +2092,7 @@
             {
               "name": "AutoSoftware_v2.39.16.zip",
               "size": 135809126,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.16/AutoSoftware_v2.39.16.zip",
               "category": "full",
               "mirrors": [
@@ -2143,7 +2153,7 @@
             {
               "name": "AutoSoftware_v2.39.12.zip",
               "size": 135791187,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.12/AutoSoftware_v2.39.12.zip",
               "category": "full",
               "mirrors": [
@@ -2204,7 +2214,7 @@
             {
               "name": "AutoSoftware_v2.39.11.zip",
               "size": 135787124,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.11/AutoSoftware_v2.39.11.zip",
               "category": "full",
               "mirrors": [
@@ -2265,7 +2275,7 @@
             {
               "name": "AutoSoftware_v2.39.10.zip",
               "size": 135787158,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.10/AutoSoftware_v2.39.10.zip",
               "category": "full",
               "mirrors": [
@@ -2326,7 +2336,7 @@
             {
               "name": "AutoSoftware_v2.39.9.zip",
               "size": 135786159,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.9/AutoSoftware_v2.39.9.zip",
               "category": "full",
               "mirrors": [
@@ -2351,7 +2361,7 @@
             {
               "name": "HmiTouchControls.dll",
               "size": 97280,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.9/HmiTouchControls.dll",
               "category": "lib",
               "mirrors": [
@@ -2387,7 +2397,7 @@
             {
               "name": "AutoSoftware_v2.39.6.zip",
               "size": 135778095,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.6/AutoSoftware_v2.39.6.zip",
               "category": "full",
               "mirrors": [
@@ -2412,7 +2422,7 @@
             {
               "name": "HmiTouchControls.dll",
               "size": 94208,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.6/HmiTouchControls.dll",
               "category": "lib",
               "mirrors": [
@@ -2448,7 +2458,7 @@
             {
               "name": "AutoSoftware_v2.38.1.zip",
               "size": 135759411,
-              "downloadCount": 3,
+              "downloadCount": 4,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.38.1/AutoSoftware_v2.38.1.zip",
               "category": "full",
               "mirrors": [
@@ -2509,7 +2519,7 @@
             {
               "name": "AutoSoftware_v2.38.0.zip",
               "size": 135756511,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.38.0/AutoSoftware_v2.38.0.zip",
               "category": "full",
               "mirrors": [
@@ -2570,7 +2580,7 @@
             {
               "name": "AutoSoftware_v2.36.0.zip",
               "size": 135687046,
-              "downloadCount": 3,
+              "downloadCount": 4,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.36.0/AutoSoftware_v2.36.0.zip",
               "category": "full",
               "mirrors": [
@@ -2631,7 +2641,7 @@
             {
               "name": "AutoSoftware_v2.35.2.zip",
               "size": 135696323,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.35.2/AutoSoftware_v2.35.2.zip",
               "category": "full",
               "mirrors": [
@@ -2692,7 +2702,7 @@
             {
               "name": "AutoSoftware_v2.34.1.zip",
               "size": 135682640,
-              "downloadCount": 1,
+              "downloadCount": 2,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.34.1/AutoSoftware_v2.34.1.zip",
               "category": "full",
               "mirrors": [
@@ -2753,7 +2763,7 @@
             {
               "name": "AutoSoftware_v2.33.2.zip",
               "size": 135670928,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.33.2/AutoSoftware_v2.33.2.zip",
               "category": "full",
               "mirrors": [
@@ -2778,7 +2788,7 @@
             {
               "name": "HmiTouchControls.dll",
               "size": 93696,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.33.2/HmiTouchControls.dll",
               "category": "lib",
               "mirrors": [
@@ -2814,7 +2824,7 @@
             {
               "name": "AutoSoftware_v2.33.1.zip",
               "size": 135669511,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.33.1/AutoSoftware_v2.33.1.zip",
               "category": "full",
               "mirrors": [
@@ -2875,7 +2885,7 @@
             {
               "name": "AutoSoftware_v2.33.0.zip",
               "size": 135669576,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.33.0/AutoSoftware_v2.33.0.zip",
               "category": "full",
               "mirrors": [
@@ -2936,7 +2946,7 @@
             {
               "name": "AutoSoftware_v2.32.3.zip",
               "size": 135668721,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.32.3/AutoSoftware_v2.32.3.zip",
               "category": "full",
               "mirrors": [
@@ -2997,7 +3007,7 @@
             {
               "name": "AutoSoftware_v2.32.2.zip",
               "size": 135668471,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.32.2/AutoSoftware_v2.32.2.zip",
               "category": "full",
               "mirrors": [
@@ -3058,7 +3068,7 @@
             {
               "name": "AutoSoftware_v2.32.1.zip",
               "size": 135668306,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.32.1/AutoSoftware_v2.32.1.zip",
               "category": "full",
               "mirrors": [
@@ -3119,7 +3129,7 @@
             {
               "name": "AutoSoftware_v2.32.0.zip",
               "size": 135668128,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.32.0/AutoSoftware_v2.32.0.zip",
               "category": "full",
               "mirrors": [
@@ -3180,7 +3190,7 @@
             {
               "name": "AutoSoftware_v2.31.3.zip",
               "size": 135666625,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.31.3/AutoSoftware_v2.31.3.zip",
               "category": "full",
               "mirrors": [
@@ -3241,7 +3251,7 @@
             {
               "name": "AutoSoftware_v2.31.2.zip",
               "size": 135665523,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.31.2/AutoSoftware_v2.31.2.zip",
               "category": "full",
               "mirrors": [
@@ -3302,7 +3312,7 @@
             {
               "name": "AutoSoftware_v2.30.1.zip",
               "size": 135714019,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.30.1/AutoSoftware_v2.30.1.zip",
               "category": "full",
               "mirrors": [
@@ -3363,7 +3373,7 @@
             {
               "name": "AutoSoftware_v2.30.0.zip",
               "size": 135713626,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.30.0/AutoSoftware_v2.30.0.zip",
               "category": "full",
               "mirrors": [
@@ -3424,7 +3434,7 @@
             {
               "name": "AutoSoftware_v2.29.0.zip",
               "size": 135681780,
-              "downloadCount": 0,
+              "downloadCount": 2,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.29.0/AutoSoftware_v2.29.0.zip",
               "category": "full",
               "mirrors": [
@@ -3485,7 +3495,7 @@
             {
               "name": "AutoSoftware_v2.28.4.zip",
               "size": 135678518,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.28.4/AutoSoftware_v2.28.4.zip",
               "category": "full",
               "mirrors": [
@@ -3546,7 +3556,7 @@
             {
               "name": "AutoSoftware_v2.28.3.zip",
               "size": 135678080,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.28.3/AutoSoftware_v2.28.3.zip",
               "category": "full",
               "mirrors": [
@@ -3607,7 +3617,7 @@
             {
               "name": "AutoSoftware_v2.28.2.zip",
               "size": 135676680,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.28.2/AutoSoftware_v2.28.2.zip",
               "category": "full",
               "mirrors": [
@@ -3632,7 +3642,7 @@
             {
               "name": "HmiTouchControls.dll",
               "size": 93696,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.28.2/HmiTouchControls.dll",
               "category": "lib",
               "mirrors": [
@@ -3668,7 +3678,7 @@
             {
               "name": "AutoSoftware_v2.28.1.zip",
               "size": 135676845,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.28.1/AutoSoftware_v2.28.1.zip",
               "category": "full",
               "mirrors": [
@@ -3729,7 +3739,7 @@
             {
               "name": "AutoSoftware_v2.28.0.zip",
               "size": 135674520,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.28.0/AutoSoftware_v2.28.0.zip",
               "category": "full",
               "mirrors": [
@@ -3754,7 +3764,7 @@
             {
               "name": "HmiTouchControls.dll",
               "size": 93696,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.28.0/HmiTouchControls.dll",
               "category": "lib",
               "mirrors": [
@@ -3790,7 +3800,7 @@
             {
               "name": "AutoSoftware_v2.25.0.zip",
               "size": 135673462,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.25.0/AutoSoftware_v2.25.0.zip",
               "category": "full",
               "mirrors": [
@@ -3851,7 +3861,7 @@
             {
               "name": "AutoSoftware_v2.24.5.zip",
               "size": 135666018,
-              "downloadCount": 1,
+              "downloadCount": 2,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.24.5/AutoSoftware_v2.24.5.zip",
               "category": "full",
               "mirrors": [
@@ -3912,7 +3922,7 @@
             {
               "name": "AutoSoftware_v2.24.4.zip",
               "size": 135664084,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.24.4/AutoSoftware_v2.24.4.zip",
               "category": "full",
               "mirrors": [
@@ -3973,7 +3983,7 @@
             {
               "name": "AutoSoftware_v2.24.3.zip",
               "size": 135664552,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.24.3/AutoSoftware_v2.24.3.zip",
               "category": "full",
               "mirrors": [
@@ -4034,7 +4044,7 @@
             {
               "name": "AutoSoftware_v2.24.1.zip",
               "size": 135659565,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.24.1/AutoSoftware_v2.24.1.zip",
               "category": "full",
               "mirrors": [
@@ -4095,7 +4105,7 @@
             {
               "name": "AutoSoftware_v2.24.0.zip",
               "size": 135658949,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.24.0/AutoSoftware_v2.24.0.zip",
               "category": "full",
               "mirrors": [
@@ -4156,7 +4166,7 @@
             {
               "name": "AutoSoftware_v2.23.0.zip",
               "size": 135550220,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.23.0/AutoSoftware_v2.23.0.zip",
               "category": "full",
               "mirrors": [
@@ -4217,7 +4227,7 @@
             {
               "name": "AutoSoftware_v2.22.0.zip",
               "size": 135547816,
-              "downloadCount": 1,
+              "downloadCount": 2,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.22.0/AutoSoftware_v2.22.0.zip",
               "category": "full",
               "mirrors": [
@@ -4278,7 +4288,7 @@
             {
               "name": "AutoSoftware_v2.21.2.zip",
               "size": 135510392,
-              "downloadCount": 3,
+              "downloadCount": 4,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.21.2/AutoSoftware_v2.21.2.zip",
               "category": "full",
               "mirrors": [
@@ -4339,7 +4349,7 @@
             {
               "name": "AutoSoftware_v2.21.1.zip",
               "size": 135510028,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.21.1/AutoSoftware_v2.21.1.zip",
               "category": "full",
               "mirrors": [
@@ -4400,7 +4410,7 @@
             {
               "name": "AutoSoftware_v2.21.0.zip",
               "size": 135510115,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.21.0/AutoSoftware_v2.21.0.zip",
               "category": "full",
               "mirrors": [
@@ -4461,7 +4471,7 @@
             {
               "name": "AutoSoftware_v2.20.0.zip",
               "size": 135502066,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.20.0/AutoSoftware_v2.20.0.zip",
               "category": "full",
               "mirrors": [
@@ -4522,7 +4532,7 @@
             {
               "name": "AutoSoftware_v2.19.0.zip",
               "size": 135500098,
-              "downloadCount": 2,
+              "downloadCount": 3,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.19.0/AutoSoftware_v2.19.0.zip",
               "category": "full",
               "mirrors": [
@@ -4583,7 +4593,7 @@
             {
               "name": "AutoSoftware_v2.18.2.zip",
               "size": 135498397,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.18.2/AutoSoftware_v2.18.2.zip",
               "category": "full",
               "mirrors": [
@@ -4644,7 +4654,7 @@
             {
               "name": "AutoSoftware_v2.18.1.zip",
               "size": 135498484,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.18.1/AutoSoftware_v2.18.1.zip",
               "category": "full",
               "mirrors": [
@@ -4705,7 +4715,7 @@
             {
               "name": "AutoSoftware_v2.18.0.zip",
               "size": 135497277,
-              "downloadCount": 2,
+              "downloadCount": 3,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.18.0/AutoSoftware_v2.18.0.zip",
               "category": "full",
               "mirrors": [
@@ -4766,7 +4776,7 @@
             {
               "name": "AutoSoftware_v2.17.1.zip",
               "size": 135474508,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.17.1/AutoSoftware_v2.17.1.zip",
               "category": "full",
               "mirrors": [
@@ -4827,7 +4837,7 @@
             {
               "name": "AutoSoftware_v2.17.0.zip",
               "size": 135411537,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.17.0/AutoSoftware_v2.17.0.zip",
               "category": "full",
               "mirrors": [
@@ -4924,7 +4934,7 @@
             {
               "name": "AutoSoftware_v2.15.1.zip",
               "size": 135322298,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.15.1/AutoSoftware_v2.15.1.zip",
               "category": "full",
               "mirrors": [
@@ -4985,7 +4995,7 @@
             {
               "name": "AutoSoftware_v2.15.0.zip",
               "size": 289178771,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.15.0/AutoSoftware_v2.15.0.zip",
               "category": "full",
               "mirrors": [
@@ -5046,7 +5056,7 @@
             {
               "name": "AutoSoftware_v2.14.0.zip",
               "size": 289140180,
-              "downloadCount": 0,
+              "downloadCount": 2,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.14.0/AutoSoftware_v2.14.0.zip",
               "category": "full",
               "mirrors": [
@@ -5107,7 +5117,7 @@
             {
               "name": "AutoSoftware_v2.13.1.zip",
               "size": 289114869,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.13.1/AutoSoftware_v2.13.1.zip",
               "category": "full",
               "mirrors": [
@@ -5168,7 +5178,7 @@
             {
               "name": "AutoSoftware_v2.13.0.zip",
               "size": 289114291,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.13.0/AutoSoftware_v2.13.0.zip",
               "category": "full",
               "mirrors": [
@@ -5229,7 +5239,7 @@
             {
               "name": "AutoSoftware_v2.12.38.zip",
               "size": 289109294,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.38/AutoSoftware_v2.12.38.zip",
               "category": "full",
               "mirrors": [
@@ -5290,7 +5300,7 @@
             {
               "name": "AutoSoftware_v2.12.37.zip",
               "size": 289109064,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.37/AutoSoftware_v2.12.37.zip",
               "category": "full",
               "mirrors": [
@@ -5351,7 +5361,7 @@
             {
               "name": "AutoSoftware_v2.12.36.zip",
               "size": 289108516,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.36/AutoSoftware_v2.12.36.zip",
               "category": "full",
               "mirrors": [
@@ -5412,7 +5422,7 @@
             {
               "name": "AutoSoftware_v2.12.35.zip",
               "size": 289108630,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.35/AutoSoftware_v2.12.35.zip",
               "category": "full",
               "mirrors": [
@@ -5473,7 +5483,7 @@
             {
               "name": "AutoSoftware_v2.12.34.zip",
               "size": 289107750,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.34/AutoSoftware_v2.12.34.zip",
               "category": "full",
               "mirrors": [
@@ -5534,7 +5544,7 @@
             {
               "name": "AutoSoftware_v2.12.33.zip",
               "size": 289107667,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.33/AutoSoftware_v2.12.33.zip",
               "category": "full",
               "mirrors": [
@@ -5595,7 +5605,7 @@
             {
               "name": "AutoSoftware_v2.12.32.zip",
               "size": 289106233,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.32/AutoSoftware_v2.12.32.zip",
               "category": "full",
               "mirrors": [
@@ -5656,7 +5666,7 @@
             {
               "name": "AutoSoftware_v2.12.31.zip",
               "size": 289105739,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.31/AutoSoftware_v2.12.31.zip",
               "category": "full",
               "mirrors": [
@@ -5717,7 +5727,7 @@
             {
               "name": "AutoSoftware_v2.12.29.zip",
               "size": 289023062,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.29/AutoSoftware_v2.12.29.zip",
               "category": "full",
               "mirrors": [
@@ -5778,7 +5788,7 @@
             {
               "name": "AutoSoftware_v2.12.28.zip",
               "size": 289017310,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.28/AutoSoftware_v2.12.28.zip",
               "category": "full",
               "mirrors": [
@@ -5839,7 +5849,7 @@
             {
               "name": "AutoSoftware_v2.12.27.zip",
               "size": 289016797,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.27/AutoSoftware_v2.12.27.zip",
               "category": "full",
               "mirrors": [
@@ -5887,67 +5897,6 @@
               ]
             }
           ]
-        },
-        {
-          "version": "v2.12.26",
-          "tag": "v2.12.26",
-          "trackKey": "app",
-          "title": "v2.12.26",
-          "date": "2026-07-07T14:09:31Z",
-          "prerelease": false,
-          "body": "- 工序 AI 助手新增「问答」动作: 直接回答工序 API/写法问题(如 ShowChoice 怎么用), 单轮直答不走编译闭环, 答案可复制不碰编辑器\n- AI 助手改模式切换制: 右侧按钮只切换模式(默认问答), 回车/「发送」才执行, 不再点按钮立即跑\n- AI 模型加载体验: 显存不足导致推理进程退出时自动降 CPU 重试(不再傻等180秒超时), 等待期每10秒报进度, 失败报错附 llama-server 最近日志",
-          "files": [
-            {
-              "name": "AutoSoftware_v2.12.26.zip",
-              "size": 289011017,
-              "downloadCount": 0,
-              "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.26/AutoSoftware_v2.12.26.zip",
-              "category": "full",
-              "mirrors": [
-                {
-                  "name": "加速线路 1",
-                  "url": "https://ghfast.top/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.26/AutoSoftware_v2.12.26.zip"
-                },
-                {
-                  "name": "加速线路 2",
-                  "url": "https://ghproxy.net/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.26/AutoSoftware_v2.12.26.zip"
-                },
-                {
-                  "name": "加速线路 3",
-                  "url": "https://gh-proxy.com/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.26/AutoSoftware_v2.12.26.zip"
-                },
-                {
-                  "name": "加速线路 4",
-                  "url": "https://mirror.ghproxy.com/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.26/AutoSoftware_v2.12.26.zip"
-                }
-              ]
-            },
-            {
-              "name": "HmiTouchControls.dll",
-              "size": 93696,
-              "downloadCount": 0,
-              "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.26/HmiTouchControls.dll",
-              "category": "other",
-              "mirrors": [
-                {
-                  "name": "加速线路 1",
-                  "url": "https://ghfast.top/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.26/HmiTouchControls.dll"
-                },
-                {
-                  "name": "加速线路 2",
-                  "url": "https://ghproxy.net/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.26/HmiTouchControls.dll"
-                },
-                {
-                  "name": "加速线路 3",
-                  "url": "https://gh-proxy.com/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.26/HmiTouchControls.dll"
-                },
-                {
-                  "name": "加速线路 4",
-                  "url": "https://mirror.ghproxy.com/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.26/HmiTouchControls.dll"
-                }
-              ]
-            }
-          ]
         }
       ]
     },
@@ -5965,7 +5914,7 @@
         {
           "name": "onload_20260724.zip",
           "size": 68980921,
-          "downloadCount": 1,
+          "downloadCount": 2,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/device-20260724/onload_20260724.zip",
           "category": "other",
           "mirrors": [
@@ -5990,7 +5939,7 @@
         {
           "name": "unload_20260724.zip",
           "size": 24361209,
-          "downloadCount": 1,
+          "downloadCount": 2,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/device-20260724/unload_20260724.zip",
           "category": "other",
           "mirrors": [
@@ -6017,6 +5966,16 @@
   ],
   "versions": [
     {
+      "version": "v3.1.30",
+      "tag": "v3.1.30",
+      "trackKey": "app",
+      "title": "v3.1.30",
+      "date": "2026-11-27T01:47:14Z",
+      "prerelease": false,
+      "body": "- 工作流通用机器人移动节点增加“阻塞等待”，默认开启，置于“超时报警”旁；关闭后放行后续节点，保留运动完成跟踪、停止、超时报警及失败处理，保存和复制均保留设置。\n- 修复工作流属性区“获取当前位置”按钮在悬停、按下、禁用及读取中变为浅色而文字不清的问题，统一深色按钮状态。\n- HMI 绑定槽位的页面按容器边界和圆角裁剪，超出内容隐藏，避免遮挡槽位外框、页签和相邻说明区；支持多页分类、热重载与窗口缩放。\n- 修复工作流机器人移动节点双击 JOG 的坐标显示：位置和姿态随所选工件坐标换算，统一设备调整页显示规则；无效坐标系清空反馈，隔离重连缓存和迟到连接通知。\n- 机器调整机器人 JOG 工件坐标改为当前机器人下拉选择，笛卡尔反馈同步显示所选坐标；电装支持只读 Work 定义换算并隔离重连缓存。\n- 修正虚拟机器人异步直线、关节及圆弧运动未向插补循环传入取消标记的问题，补充取消回归。\n- 工作流机器人点位增加获取当前位置：支持绝对点、圆弧、关节、多点与示教；保护参数绑定并保留电装原生构型和坐标编号，相对移动暂不增加。\n- 正运动 EtherCAT 回零按标准驱动器模式自动调用 BusCmd_Datum，114 等控制器模式保持 Single_Datum；删除额外回零方式选项，修正回零失败、取消及完成判断。\n- 工序控件改为「实时」同款单钮：整块按钮按实时状态着色（运行绿/暂停橙/异常红/完成蓝/停止灰）+名称/Step 行，组合式「状态条+动作方块」废弃；启动用途=点击启动、运行中再点停止；与工作流控件完全同款，老页面自动换新样子不用重拖",
+      "files": []
+    },
+    {
       "version": "v2.39.344",
       "tag": "v2.39.344",
       "trackKey": "app",
@@ -6028,7 +5987,7 @@
         {
           "name": "AutoSoftware_v2.39.344.zip",
           "size": 170701041,
-          "downloadCount": 0,
+          "downloadCount": 4,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.344/AutoSoftware_v2.39.344.zip",
           "category": "full",
           "mirrors": [
@@ -6053,7 +6012,7 @@
         {
           "name": "HmiTouchControls.dll",
           "size": 178176,
-          "downloadCount": 0,
+          "downloadCount": 2,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.344/HmiTouchControls.dll",
           "category": "lib",
           "mirrors": [
@@ -6089,7 +6048,7 @@
         {
           "name": "AutoSoftware_v2.39.223.zip",
           "size": 136412943,
-          "downloadCount": 5,
+          "downloadCount": 6,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.223/AutoSoftware_v2.39.223.zip",
           "category": "full",
           "mirrors": [
@@ -6150,7 +6109,7 @@
         {
           "name": "AutoSoftware_v2.39.160.zip",
           "size": 134117066,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.160/AutoSoftware_v2.39.160.zip",
           "category": "full",
           "mirrors": [
@@ -6211,7 +6170,7 @@
         {
           "name": "AutoSoftware_v2.39.159.zip",
           "size": 134117369,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.159/AutoSoftware_v2.39.159.zip",
           "category": "full",
           "mirrors": [
@@ -6236,7 +6195,7 @@
         {
           "name": "HmiTouchControls.dll",
           "size": 225280,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.159/HmiTouchControls.dll",
           "category": "lib",
           "mirrors": [
@@ -6272,7 +6231,7 @@
         {
           "name": "AutoSoftware_v2.39.158.zip",
           "size": 136265284,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.158/AutoSoftware_v2.39.158.zip",
           "category": "full",
           "mirrors": [
@@ -6333,7 +6292,7 @@
         {
           "name": "AutoSoftware_v2.39.157.zip",
           "size": 136263618,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.157/AutoSoftware_v2.39.157.zip",
           "category": "full",
           "mirrors": [
@@ -6358,7 +6317,7 @@
         {
           "name": "HmiTouchControls.dll",
           "size": 220672,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.157/HmiTouchControls.dll",
           "category": "lib",
           "mirrors": [
@@ -6394,7 +6353,7 @@
         {
           "name": "AutoSoftware_v2.39.156.zip",
           "size": 136263290,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.156/AutoSoftware_v2.39.156.zip",
           "category": "full",
           "mirrors": [
@@ -6455,7 +6414,7 @@
         {
           "name": "AutoSoftware_v2.39.155.zip",
           "size": 136263086,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.155/AutoSoftware_v2.39.155.zip",
           "category": "full",
           "mirrors": [
@@ -6516,7 +6475,7 @@
         {
           "name": "AutoSoftware_v2.39.154.zip",
           "size": 136262888,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.154/AutoSoftware_v2.39.154.zip",
           "category": "full",
           "mirrors": [
@@ -6541,7 +6500,7 @@
         {
           "name": "HmiTouchControls.dll",
           "size": 220160,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.154/HmiTouchControls.dll",
           "category": "lib",
           "mirrors": [
@@ -6577,7 +6536,7 @@
         {
           "name": "AutoSoftware_v2.39.153.zip",
           "size": 136262778,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.153/AutoSoftware_v2.39.153.zip",
           "category": "full",
           "mirrors": [
@@ -6602,7 +6561,7 @@
         {
           "name": "HmiTouchControls.dll",
           "size": 220160,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.153/HmiTouchControls.dll",
           "category": "lib",
           "mirrors": [
@@ -6638,7 +6597,7 @@
         {
           "name": "AutoSoftware_v2.39.152.zip",
           "size": 136262911,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.152/AutoSoftware_v2.39.152.zip",
           "category": "full",
           "mirrors": [
@@ -6699,7 +6658,7 @@
         {
           "name": "AutoSoftware_v2.39.151.zip",
           "size": 136262773,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.151/AutoSoftware_v2.39.151.zip",
           "category": "full",
           "mirrors": [
@@ -6760,7 +6719,7 @@
         {
           "name": "AutoSoftware_v2.39.150.zip",
           "size": 136262890,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.150/AutoSoftware_v2.39.150.zip",
           "category": "full",
           "mirrors": [
@@ -6821,7 +6780,7 @@
         {
           "name": "AutoSoftware_v2.39.149.zip",
           "size": 136260357,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.149/AutoSoftware_v2.39.149.zip",
           "category": "full",
           "mirrors": [
@@ -6846,7 +6805,7 @@
         {
           "name": "HmiTouchControls.dll",
           "size": 219136,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.149/HmiTouchControls.dll",
           "category": "lib",
           "mirrors": [
@@ -6882,7 +6841,7 @@
         {
           "name": "AutoSoftware_v2.39.148.zip",
           "size": 136260392,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.148/AutoSoftware_v2.39.148.zip",
           "category": "full",
           "mirrors": [
@@ -6907,7 +6866,7 @@
         {
           "name": "HmiTouchControls.dll",
           "size": 219136,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.148/HmiTouchControls.dll",
           "category": "lib",
           "mirrors": [
@@ -6943,7 +6902,7 @@
         {
           "name": "AutoSoftware_v2.39.147.zip",
           "size": 136260342,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.147/AutoSoftware_v2.39.147.zip",
           "category": "full",
           "mirrors": [
@@ -7004,7 +6963,7 @@
         {
           "name": "AutoSoftware_v2.39.146.zip",
           "size": 136257260,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.146/AutoSoftware_v2.39.146.zip",
           "category": "full",
           "mirrors": [
@@ -7029,7 +6988,7 @@
         {
           "name": "HmiTouchControls.dll",
           "size": 211968,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.146/HmiTouchControls.dll",
           "category": "lib",
           "mirrors": [
@@ -7065,7 +7024,7 @@
         {
           "name": "AutoSoftware_v2.39.145.zip",
           "size": 136257156,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.145/AutoSoftware_v2.39.145.zip",
           "category": "full",
           "mirrors": [
@@ -7126,7 +7085,7 @@
         {
           "name": "AutoSoftware_v2.39.144.zip",
           "size": 136257231,
-          "downloadCount": 0,
+          "downloadCount": 2,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.144/AutoSoftware_v2.39.144.zip",
           "category": "full",
           "mirrors": [
@@ -7187,7 +7146,7 @@
         {
           "name": "AutoSoftware_v2.39.143.zip",
           "size": 136256796,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.143/AutoSoftware_v2.39.143.zip",
           "category": "full",
           "mirrors": [
@@ -7248,7 +7207,7 @@
         {
           "name": "AutoSoftware_v2.39.142.zip",
           "size": 136256278,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.142/AutoSoftware_v2.39.142.zip",
           "category": "full",
           "mirrors": [
@@ -7273,7 +7232,7 @@
         {
           "name": "HmiTouchControls.dll",
           "size": 210944,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.142/HmiTouchControls.dll",
           "category": "lib",
           "mirrors": [
@@ -7309,7 +7268,7 @@
         {
           "name": "AutoSoftware_v2.39.141.zip",
           "size": 136257661,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.141/AutoSoftware_v2.39.141.zip",
           "category": "full",
           "mirrors": [
@@ -7370,7 +7329,7 @@
         {
           "name": "AutoSoftware_v2.39.140.zip",
           "size": 136256932,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.140/AutoSoftware_v2.39.140.zip",
           "category": "full",
           "mirrors": [
@@ -7395,7 +7354,7 @@
         {
           "name": "HmiTouchControls.dll",
           "size": 209920,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.140/HmiTouchControls.dll",
           "category": "lib",
           "mirrors": [
@@ -7431,7 +7390,7 @@
         {
           "name": "AutoSoftware_v2.39.139.zip",
           "size": 136256304,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.139/AutoSoftware_v2.39.139.zip",
           "category": "full",
           "mirrors": [
@@ -7492,7 +7451,7 @@
         {
           "name": "AutoSoftware_v2.39.138.zip",
           "size": 136253988,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.138/AutoSoftware_v2.39.138.zip",
           "category": "full",
           "mirrors": [
@@ -7553,7 +7512,7 @@
         {
           "name": "AutoSoftware_v2.39.137.zip",
           "size": 136253688,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.137/AutoSoftware_v2.39.137.zip",
           "category": "full",
           "mirrors": [
@@ -7614,7 +7573,7 @@
         {
           "name": "AutoSoftware_v2.39.136.zip",
           "size": 136252810,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.136/AutoSoftware_v2.39.136.zip",
           "category": "full",
           "mirrors": [
@@ -7639,7 +7598,7 @@
         {
           "name": "HmiTouchControls.dll",
           "size": 209408,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.136/HmiTouchControls.dll",
           "category": "lib",
           "mirrors": [
@@ -7675,7 +7634,7 @@
         {
           "name": "AutoSoftware_v2.39.135.zip",
           "size": 136250757,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.135/AutoSoftware_v2.39.135.zip",
           "category": "full",
           "mirrors": [
@@ -7736,7 +7695,7 @@
         {
           "name": "AutoSoftware_v2.39.134.zip",
           "size": 136244954,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.134/AutoSoftware_v2.39.134.zip",
           "category": "full",
           "mirrors": [
@@ -7772,7 +7731,7 @@
         {
           "name": "AutoSoftware_v2.39.132.zip",
           "size": 136234537,
-          "downloadCount": 2,
+          "downloadCount": 3,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.132/AutoSoftware_v2.39.132.zip",
           "category": "full",
           "mirrors": [
@@ -7797,7 +7756,7 @@
         {
           "name": "HmiTouchControls.dll",
           "size": 112640,
-          "downloadCount": 3,
+          "downloadCount": 4,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.132/HmiTouchControls.dll",
           "category": "lib",
           "mirrors": [
@@ -7833,7 +7792,7 @@
         {
           "name": "AutoSoftware_v2.39.75.zip",
           "size": 136053555,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.75/AutoSoftware_v2.39.75.zip",
           "category": "full",
           "mirrors": [
@@ -7858,7 +7817,7 @@
         {
           "name": "HmiTouchControls.dll",
           "size": 109568,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.75/HmiTouchControls.dll",
           "category": "lib",
           "mirrors": [
@@ -7894,7 +7853,7 @@
         {
           "name": "AutoSoftware_v2.39.73.zip",
           "size": 136053608,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.73/AutoSoftware_v2.39.73.zip",
           "category": "full",
           "mirrors": [
@@ -7955,7 +7914,7 @@
         {
           "name": "AutoSoftware_v2.39.56.zip",
           "size": 127819098,
-          "downloadCount": 2,
+          "downloadCount": 3,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.55/AutoSoftware_v2.39.56.zip",
           "category": "other",
           "mirrors": [
@@ -8001,7 +7960,7 @@
         {
           "name": "AutoSoftware_v2.39.21.zip",
           "size": 135831356,
-          "downloadCount": 1,
+          "downloadCount": 2,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.21/AutoSoftware_v2.39.21.zip",
           "category": "full",
           "mirrors": [
@@ -8026,7 +7985,7 @@
         {
           "name": "HmiTouchControls.dll",
           "size": 100352,
-          "downloadCount": 1,
+          "downloadCount": 2,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.21/HmiTouchControls.dll",
           "category": "lib",
           "mirrors": [
@@ -8062,7 +8021,7 @@
         {
           "name": "AutoSoftware_v2.39.16.zip",
           "size": 135809126,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.16/AutoSoftware_v2.39.16.zip",
           "category": "full",
           "mirrors": [
@@ -8123,7 +8082,7 @@
         {
           "name": "AutoSoftware_v2.39.12.zip",
           "size": 135791187,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.12/AutoSoftware_v2.39.12.zip",
           "category": "full",
           "mirrors": [
@@ -8184,7 +8143,7 @@
         {
           "name": "AutoSoftware_v2.39.11.zip",
           "size": 135787124,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.11/AutoSoftware_v2.39.11.zip",
           "category": "full",
           "mirrors": [
@@ -8245,7 +8204,7 @@
         {
           "name": "AutoSoftware_v2.39.10.zip",
           "size": 135787158,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.10/AutoSoftware_v2.39.10.zip",
           "category": "full",
           "mirrors": [
@@ -8306,7 +8265,7 @@
         {
           "name": "AutoSoftware_v2.39.9.zip",
           "size": 135786159,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.9/AutoSoftware_v2.39.9.zip",
           "category": "full",
           "mirrors": [
@@ -8331,7 +8290,7 @@
         {
           "name": "HmiTouchControls.dll",
           "size": 97280,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.9/HmiTouchControls.dll",
           "category": "lib",
           "mirrors": [
@@ -8367,7 +8326,7 @@
         {
           "name": "AutoSoftware_v2.39.6.zip",
           "size": 135778095,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.6/AutoSoftware_v2.39.6.zip",
           "category": "full",
           "mirrors": [
@@ -8392,7 +8351,7 @@
         {
           "name": "HmiTouchControls.dll",
           "size": 94208,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.39.6/HmiTouchControls.dll",
           "category": "lib",
           "mirrors": [
@@ -8428,7 +8387,7 @@
         {
           "name": "AutoSoftware_v2.38.1.zip",
           "size": 135759411,
-          "downloadCount": 3,
+          "downloadCount": 4,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.38.1/AutoSoftware_v2.38.1.zip",
           "category": "full",
           "mirrors": [
@@ -8489,7 +8448,7 @@
         {
           "name": "AutoSoftware_v2.38.0.zip",
           "size": 135756511,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.38.0/AutoSoftware_v2.38.0.zip",
           "category": "full",
           "mirrors": [
@@ -8550,7 +8509,7 @@
         {
           "name": "AutoSoftware_v2.36.0.zip",
           "size": 135687046,
-          "downloadCount": 3,
+          "downloadCount": 4,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.36.0/AutoSoftware_v2.36.0.zip",
           "category": "full",
           "mirrors": [
@@ -8611,7 +8570,7 @@
         {
           "name": "AutoSoftware_v2.35.2.zip",
           "size": 135696323,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.35.2/AutoSoftware_v2.35.2.zip",
           "category": "full",
           "mirrors": [
@@ -8672,7 +8631,7 @@
         {
           "name": "onload_20260724.zip",
           "size": 68980921,
-          "downloadCount": 1,
+          "downloadCount": 2,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/device-20260724/onload_20260724.zip",
           "category": "other",
           "mirrors": [
@@ -8697,7 +8656,7 @@
         {
           "name": "unload_20260724.zip",
           "size": 24361209,
-          "downloadCount": 1,
+          "downloadCount": 2,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/device-20260724/unload_20260724.zip",
           "category": "other",
           "mirrors": [
@@ -8733,7 +8692,7 @@
         {
           "name": "AutoSoftware_v2.34.1.zip",
           "size": 135682640,
-          "downloadCount": 1,
+          "downloadCount": 2,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.34.1/AutoSoftware_v2.34.1.zip",
           "category": "full",
           "mirrors": [
@@ -8794,7 +8753,7 @@
         {
           "name": "AutoSoftware_v2.33.2.zip",
           "size": 135670928,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.33.2/AutoSoftware_v2.33.2.zip",
           "category": "full",
           "mirrors": [
@@ -8819,7 +8778,7 @@
         {
           "name": "HmiTouchControls.dll",
           "size": 93696,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.33.2/HmiTouchControls.dll",
           "category": "lib",
           "mirrors": [
@@ -8855,7 +8814,7 @@
         {
           "name": "AutoSoftware_v2.33.1.zip",
           "size": 135669511,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.33.1/AutoSoftware_v2.33.1.zip",
           "category": "full",
           "mirrors": [
@@ -8916,7 +8875,7 @@
         {
           "name": "AutoSoftware_v2.33.0.zip",
           "size": 135669576,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.33.0/AutoSoftware_v2.33.0.zip",
           "category": "full",
           "mirrors": [
@@ -8977,7 +8936,7 @@
         {
           "name": "AutoSoftware_v2.32.3.zip",
           "size": 135668721,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.32.3/AutoSoftware_v2.32.3.zip",
           "category": "full",
           "mirrors": [
@@ -9038,7 +8997,7 @@
         {
           "name": "AutoSoftware_v2.32.2.zip",
           "size": 135668471,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.32.2/AutoSoftware_v2.32.2.zip",
           "category": "full",
           "mirrors": [
@@ -9099,7 +9058,7 @@
         {
           "name": "AutoSoftware_v2.32.1.zip",
           "size": 135668306,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.32.1/AutoSoftware_v2.32.1.zip",
           "category": "full",
           "mirrors": [
@@ -9160,7 +9119,7 @@
         {
           "name": "AutoSoftware_v2.32.0.zip",
           "size": 135668128,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.32.0/AutoSoftware_v2.32.0.zip",
           "category": "full",
           "mirrors": [
@@ -9221,7 +9180,7 @@
         {
           "name": "AutoSoftware_v2.31.3.zip",
           "size": 135666625,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.31.3/AutoSoftware_v2.31.3.zip",
           "category": "full",
           "mirrors": [
@@ -9282,7 +9241,7 @@
         {
           "name": "AutoSoftware_v2.31.2.zip",
           "size": 135665523,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.31.2/AutoSoftware_v2.31.2.zip",
           "category": "full",
           "mirrors": [
@@ -9343,7 +9302,7 @@
         {
           "name": "AutoSoftware_v2.30.1.zip",
           "size": 135714019,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.30.1/AutoSoftware_v2.30.1.zip",
           "category": "full",
           "mirrors": [
@@ -9404,7 +9363,7 @@
         {
           "name": "AutoSoftware_v2.30.0.zip",
           "size": 135713626,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.30.0/AutoSoftware_v2.30.0.zip",
           "category": "full",
           "mirrors": [
@@ -9465,7 +9424,7 @@
         {
           "name": "AutoSoftware_v2.29.0.zip",
           "size": 135681780,
-          "downloadCount": 0,
+          "downloadCount": 2,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.29.0/AutoSoftware_v2.29.0.zip",
           "category": "full",
           "mirrors": [
@@ -9526,7 +9485,7 @@
         {
           "name": "AutoSoftware_v2.28.4.zip",
           "size": 135678518,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.28.4/AutoSoftware_v2.28.4.zip",
           "category": "full",
           "mirrors": [
@@ -9587,7 +9546,7 @@
         {
           "name": "AutoSoftware_v2.28.3.zip",
           "size": 135678080,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.28.3/AutoSoftware_v2.28.3.zip",
           "category": "full",
           "mirrors": [
@@ -9648,7 +9607,7 @@
         {
           "name": "AutoSoftware_v2.28.2.zip",
           "size": 135676680,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.28.2/AutoSoftware_v2.28.2.zip",
           "category": "full",
           "mirrors": [
@@ -9673,7 +9632,7 @@
         {
           "name": "HmiTouchControls.dll",
           "size": 93696,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.28.2/HmiTouchControls.dll",
           "category": "lib",
           "mirrors": [
@@ -9709,7 +9668,7 @@
         {
           "name": "AutoSoftware_v2.28.1.zip",
           "size": 135676845,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.28.1/AutoSoftware_v2.28.1.zip",
           "category": "full",
           "mirrors": [
@@ -9770,7 +9729,7 @@
         {
           "name": "AutoSoftware_v2.28.0.zip",
           "size": 135674520,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.28.0/AutoSoftware_v2.28.0.zip",
           "category": "full",
           "mirrors": [
@@ -9795,7 +9754,7 @@
         {
           "name": "HmiTouchControls.dll",
           "size": 93696,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.28.0/HmiTouchControls.dll",
           "category": "lib",
           "mirrors": [
@@ -9831,7 +9790,7 @@
         {
           "name": "AutoSoftware_v2.25.0.zip",
           "size": 135673462,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.25.0/AutoSoftware_v2.25.0.zip",
           "category": "full",
           "mirrors": [
@@ -9892,7 +9851,7 @@
         {
           "name": "AutoSoftware_v2.24.5.zip",
           "size": 135666018,
-          "downloadCount": 1,
+          "downloadCount": 2,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.24.5/AutoSoftware_v2.24.5.zip",
           "category": "full",
           "mirrors": [
@@ -9953,7 +9912,7 @@
         {
           "name": "AutoSoftware_v2.24.4.zip",
           "size": 135664084,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.24.4/AutoSoftware_v2.24.4.zip",
           "category": "full",
           "mirrors": [
@@ -10014,7 +9973,7 @@
         {
           "name": "AutoSoftware_v2.24.3.zip",
           "size": 135664552,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.24.3/AutoSoftware_v2.24.3.zip",
           "category": "full",
           "mirrors": [
@@ -10075,7 +10034,7 @@
         {
           "name": "AutoSoftware_v2.24.1.zip",
           "size": 135659565,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.24.1/AutoSoftware_v2.24.1.zip",
           "category": "full",
           "mirrors": [
@@ -10136,7 +10095,7 @@
         {
           "name": "AutoSoftware_v2.24.0.zip",
           "size": 135658949,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.24.0/AutoSoftware_v2.24.0.zip",
           "category": "full",
           "mirrors": [
@@ -10197,7 +10156,7 @@
         {
           "name": "AutoSoftware_v2.23.0.zip",
           "size": 135550220,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.23.0/AutoSoftware_v2.23.0.zip",
           "category": "full",
           "mirrors": [
@@ -10258,7 +10217,7 @@
         {
           "name": "AutoSoftware_v2.22.0.zip",
           "size": 135547816,
-          "downloadCount": 1,
+          "downloadCount": 2,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.22.0/AutoSoftware_v2.22.0.zip",
           "category": "full",
           "mirrors": [
@@ -10319,7 +10278,7 @@
         {
           "name": "AutoSoftware_v2.21.2.zip",
           "size": 135510392,
-          "downloadCount": 3,
+          "downloadCount": 4,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.21.2/AutoSoftware_v2.21.2.zip",
           "category": "full",
           "mirrors": [
@@ -10380,7 +10339,7 @@
         {
           "name": "AutoSoftware_v2.21.1.zip",
           "size": 135510028,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.21.1/AutoSoftware_v2.21.1.zip",
           "category": "full",
           "mirrors": [
@@ -10441,7 +10400,7 @@
         {
           "name": "AutoSoftware_v2.21.0.zip",
           "size": 135510115,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.21.0/AutoSoftware_v2.21.0.zip",
           "category": "full",
           "mirrors": [
@@ -10502,7 +10461,7 @@
         {
           "name": "AutoSoftware_v2.20.0.zip",
           "size": 135502066,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.20.0/AutoSoftware_v2.20.0.zip",
           "category": "full",
           "mirrors": [
@@ -10563,7 +10522,7 @@
         {
           "name": "AutoSoftware_v2.19.0.zip",
           "size": 135500098,
-          "downloadCount": 2,
+          "downloadCount": 3,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.19.0/AutoSoftware_v2.19.0.zip",
           "category": "full",
           "mirrors": [
@@ -10624,7 +10583,7 @@
         {
           "name": "AutoSoftware_v2.18.2.zip",
           "size": 135498397,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.18.2/AutoSoftware_v2.18.2.zip",
           "category": "full",
           "mirrors": [
@@ -10685,7 +10644,7 @@
         {
           "name": "AutoSoftware_v2.18.1.zip",
           "size": 135498484,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.18.1/AutoSoftware_v2.18.1.zip",
           "category": "full",
           "mirrors": [
@@ -10746,7 +10705,7 @@
         {
           "name": "AutoSoftware_v2.18.0.zip",
           "size": 135497277,
-          "downloadCount": 2,
+          "downloadCount": 3,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.18.0/AutoSoftware_v2.18.0.zip",
           "category": "full",
           "mirrors": [
@@ -10807,7 +10766,7 @@
         {
           "name": "AutoSoftware_v2.17.1.zip",
           "size": 135474508,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.17.1/AutoSoftware_v2.17.1.zip",
           "category": "full",
           "mirrors": [
@@ -10868,7 +10827,7 @@
         {
           "name": "AutoSoftware_v2.17.0.zip",
           "size": 135411537,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.17.0/AutoSoftware_v2.17.0.zip",
           "category": "full",
           "mirrors": [
@@ -10965,7 +10924,7 @@
         {
           "name": "AutoSoftware_v2.15.1.zip",
           "size": 135322298,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.15.1/AutoSoftware_v2.15.1.zip",
           "category": "full",
           "mirrors": [
@@ -11026,7 +10985,7 @@
         {
           "name": "AutoSoftware_v2.15.0.zip",
           "size": 289178771,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.15.0/AutoSoftware_v2.15.0.zip",
           "category": "full",
           "mirrors": [
@@ -11087,7 +11046,7 @@
         {
           "name": "AutoSoftware_v2.14.0.zip",
           "size": 289140180,
-          "downloadCount": 0,
+          "downloadCount": 2,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.14.0/AutoSoftware_v2.14.0.zip",
           "category": "full",
           "mirrors": [
@@ -11148,7 +11107,7 @@
         {
           "name": "AutoSoftware_v2.13.1.zip",
           "size": 289114869,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.13.1/AutoSoftware_v2.13.1.zip",
           "category": "full",
           "mirrors": [
@@ -11209,7 +11168,7 @@
         {
           "name": "AutoSoftware_v2.13.0.zip",
           "size": 289114291,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.13.0/AutoSoftware_v2.13.0.zip",
           "category": "full",
           "mirrors": [
@@ -11270,7 +11229,7 @@
         {
           "name": "AutoSoftware_v2.12.38.zip",
           "size": 289109294,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.38/AutoSoftware_v2.12.38.zip",
           "category": "full",
           "mirrors": [
@@ -11331,7 +11290,7 @@
         {
           "name": "AutoSoftware_v2.12.37.zip",
           "size": 289109064,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.37/AutoSoftware_v2.12.37.zip",
           "category": "full",
           "mirrors": [
@@ -11392,7 +11351,7 @@
         {
           "name": "AutoSoftware_v2.12.36.zip",
           "size": 289108516,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.36/AutoSoftware_v2.12.36.zip",
           "category": "full",
           "mirrors": [
@@ -11453,7 +11412,7 @@
         {
           "name": "AutoSoftware_v2.12.35.zip",
           "size": 289108630,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.35/AutoSoftware_v2.12.35.zip",
           "category": "full",
           "mirrors": [
@@ -11514,7 +11473,7 @@
         {
           "name": "AutoSoftware_v2.12.34.zip",
           "size": 289107750,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.34/AutoSoftware_v2.12.34.zip",
           "category": "full",
           "mirrors": [
@@ -11575,7 +11534,7 @@
         {
           "name": "AutoSoftware_v2.12.33.zip",
           "size": 289107667,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.33/AutoSoftware_v2.12.33.zip",
           "category": "full",
           "mirrors": [
@@ -11636,7 +11595,7 @@
         {
           "name": "AutoSoftware_v2.12.32.zip",
           "size": 289106233,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.32/AutoSoftware_v2.12.32.zip",
           "category": "full",
           "mirrors": [
@@ -11697,7 +11656,7 @@
         {
           "name": "AutoSoftware_v2.12.31.zip",
           "size": 289105739,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.31/AutoSoftware_v2.12.31.zip",
           "category": "full",
           "mirrors": [
@@ -11758,7 +11717,7 @@
         {
           "name": "AutoSoftware_v2.12.29.zip",
           "size": 289023062,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.29/AutoSoftware_v2.12.29.zip",
           "category": "full",
           "mirrors": [
@@ -11819,7 +11778,7 @@
         {
           "name": "AutoSoftware_v2.12.28.zip",
           "size": 289017310,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.28/AutoSoftware_v2.12.28.zip",
           "category": "full",
           "mirrors": [
@@ -11880,7 +11839,7 @@
         {
           "name": "AutoSoftware_v2.12.27.zip",
           "size": 289016797,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.27/AutoSoftware_v2.12.27.zip",
           "category": "full",
           "mirrors": [
@@ -11924,67 +11883,6 @@
             {
               "name": "加速线路 4",
               "url": "https://mirror.ghproxy.com/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.27/HmiTouchControls.dll"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "version": "v2.12.26",
-      "tag": "v2.12.26",
-      "trackKey": "app",
-      "title": "v2.12.26",
-      "date": "2026-07-07T14:09:31Z",
-      "prerelease": false,
-      "body": "- 工序 AI 助手新增「问答」动作: 直接回答工序 API/写法问题(如 ShowChoice 怎么用), 单轮直答不走编译闭环, 答案可复制不碰编辑器\n- AI 助手改模式切换制: 右侧按钮只切换模式(默认问答), 回车/「发送」才执行, 不再点按钮立即跑\n- AI 模型加载体验: 显存不足导致推理进程退出时自动降 CPU 重试(不再傻等180秒超时), 等待期每10秒报进度, 失败报错附 llama-server 最近日志",
-      "files": [
-        {
-          "name": "AutoSoftware_v2.12.26.zip",
-          "size": 289011017,
-          "downloadCount": 0,
-          "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.26/AutoSoftware_v2.12.26.zip",
-          "category": "full",
-          "mirrors": [
-            {
-              "name": "加速线路 1",
-              "url": "https://ghfast.top/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.26/AutoSoftware_v2.12.26.zip"
-            },
-            {
-              "name": "加速线路 2",
-              "url": "https://ghproxy.net/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.26/AutoSoftware_v2.12.26.zip"
-            },
-            {
-              "name": "加速线路 3",
-              "url": "https://gh-proxy.com/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.26/AutoSoftware_v2.12.26.zip"
-            },
-            {
-              "name": "加速线路 4",
-              "url": "https://mirror.ghproxy.com/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.26/AutoSoftware_v2.12.26.zip"
-            }
-          ]
-        },
-        {
-          "name": "HmiTouchControls.dll",
-          "size": 93696,
-          "downloadCount": 0,
-          "url": "https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.26/HmiTouchControls.dll",
-          "category": "other",
-          "mirrors": [
-            {
-              "name": "加速线路 1",
-              "url": "https://ghfast.top/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.26/HmiTouchControls.dll"
-            },
-            {
-              "name": "加速线路 2",
-              "url": "https://ghproxy.net/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.26/HmiTouchControls.dll"
-            },
-            {
-              "name": "加速线路 3",
-              "url": "https://gh-proxy.com/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.26/HmiTouchControls.dll"
-            },
-            {
-              "name": "加速线路 4",
-              "url": "https://mirror.ghproxy.com/https://github.com/sushangxiong0312-ctrl/SY/releases/download/v2.12.26/HmiTouchControls.dll"
             }
           ]
         }
